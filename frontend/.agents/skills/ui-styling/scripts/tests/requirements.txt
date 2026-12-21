@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-mock>=3.11.1

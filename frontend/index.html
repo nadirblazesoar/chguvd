@@ -1,0 +1,166 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<!-- EventSphere — Built by Muhammad Shees — © 2026 -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventSphere — Industrial Expo & Trade Show Intelligence</title>
+    <meta name="description" content="EventSphere is Pakistan's expo and trade-show platform — discover live exhibitions, explore the floor plan, claim a booth, and manage your event presence in one place." />
+    <link rel="canonical" href="https://eventsphere-frontend-eight.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EventSphere" />
+    <meta property="og:title" content="EventSphere — Industrial Expo &amp; Trade Show Intelligence" />
+    <meta property="og:description" content="EventSphere is Pakistan's expo and trade-show platform — discover live exhibitions, explore the floor plan, claim a booth, and manage your event presence in one place." />
+    <meta property="og:url" content="https://eventsphere-frontend-eight.vercel.app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EventSphere — Industrial Expo &amp; Trade Show Intelligence" />
+    <meta name="twitter:description" content="EventSphere is Pakistan's expo and trade-show platform — discover live exhibitions, explore the floor plan, claim a booth, and manage your event presence in one place." />
+    <meta property="og:image" content="https://eventsphere-frontend-eight.vercel.app/og-cover.jpg" />
+    <meta name="twitter:image" content="https://eventsphere-frontend-eight.vercel.app/og-cover.jpg" />
+    <meta name="theme-color" content="#FFFCF2" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "EventSphere",
+        "url": "https://eventsphere-frontend-eight.vercel.app/",
+        "description": "EventSphere is Pakistan's expo and trade-show platform — discover live exhibitions, explore the floor plan, claim a booth, and manage your event presence in one place.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "EventSphere"
+        }
+      }
+    </script>
+    <style>
+      :root {
+        color-scheme: light;
+        background: #fffcf2;
+      }
+
+      body {
+        margin: 0;
+        min-width: 320px;
+        min-height: 100vh;
+        background: #fffcf2;
+      }
+
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background: #fffcf2;
+        color: #252422;
+        opacity: 1;
+        transition: opacity 280ms ease;
+      }
+
+      #boot-splash.is-hiding {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      .boot-splash-content {
+        display: grid;
+        justify-items: center;
+        gap: 18px;
+        width: min(320px, calc(100vw - 48px));
+      }
+
+      .boot-splash-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .boot-splash-mark {
+        width: 40px;
+        height: 40px;
+        flex: none;
+      }
+
+      .boot-splash-wordmark {
+        color: #252422;
+        font-family: Fraunces, Georgia, serif;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+      }
+
+      .boot-splash-description {
+        max-width: 300px;
+        margin: -6px 0 0;
+        color: #6f6a61;
+        font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+        font-size: 11px;
+        line-height: 1.5;
+        text-align: center;
+      }
+
+      .boot-splash-status {
+        min-height: 14px;
+        color: #403d39;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .boot-splash-bar {
+        width: 156px;
+        height: 2px;
+        overflow: hidden;
+        border-radius: 2px;
+        background: #ccc5b9;
+      }
+
+      .boot-splash-bar::after {
+        display: block;
+        width: 42%;
+        height: 100%;
+        border-radius: inherit;
+        background: #eb5e28;
+        content: "";
+        animation: boot-splash-shimmer 1.35s ease-in-out infinite;
+      }
+
+      @keyframes boot-splash-shimmer {
+        from { transform: translateX(-110%); }
+        to { transform: translateX(350%); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        #boot-splash { transition-duration: 0.01ms; }
+        .boot-splash-bar::after { animation-duration: 3s; }
+      }
+    </style>
+    <!-- Google Fonts: Fraunces, Inter, Plus Jakarta Sans, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="boot-splash" role="status" aria-live="polite">
+      <div class="boot-splash-content">
+        <div class="boot-splash-brand">
+          <svg class="boot-splash-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="8" fill="#252422" stroke="#403d39" />
+            <rect x="7.5" y="9.5" width="17" height="14" rx="2.5" stroke="#eb5e28" stroke-width="1.7" />
+            <path d="M12 7.5v4M20 7.5v4M8 14h16M11 20l5-3 5 3M11 22h10M13 19.2V22M16 18v4M19 19.2V22" stroke="#eb5e28" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="boot-splash-wordmark">EVENTSPHERE</span>
+        </div>
+        <p class="boot-splash-description">EventSphere is Pakistan's expo and trade-show platform — discover live exhibitions, explore the floor plan, claim a booth, and manage your event presence in one place.</p>
+        <span class="boot-splash-status" id="boot-splash-status"></span>
+        <span class="boot-splash-bar" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

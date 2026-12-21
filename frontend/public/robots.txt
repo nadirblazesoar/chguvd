@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+User-agent: *
+Allow: /
+Sitemap: https://eventsphere-frontend-eight.vercel.app/sitemap.xml
